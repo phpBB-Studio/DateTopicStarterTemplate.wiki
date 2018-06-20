@@ -23,7 +23,7 @@ ACP > Extensions > Date Topic Starter Template > Settings
 ![screenshot_7](https://user-images.githubusercontent.com/480857/41688470-85d65cf6-74ec-11e8-9ce4-33fa95ee3e5c.png)
 
 In here you can alter the general settings for this extension. Let's go through them.
-* **Opting if locked**<br>*If set to **"Yes"**, users will be able to withdraw from an event when the topic (and thus the event) is locked.*
+* **Opting if locked**<br>*If set to **"Yes"**, users will be able to still opting the event when the topic is locked. If set to **"No"**, the opting is locked, isn't possible to act further till the topic will be re-opened.*
 * **Filters Position**<br>*Determines on which side the filters will show up in the `viewforum`-page.<br>Filters can be applied to only show specific events, so it is easier for a user to find that one event (s)he is after.*
 * **Use PM Bot**<br>*When a user applies for an event, a private message is send to the host.<br>And when the applicant is accepted by the host, a reply to the event topic is posted with the applicant's reason.<br>Set to **"No"** if you want to use the applicant's name for the PM and reply.<br>Set to **"Yes"** if you want to use an appointed user to make the PM and reply.*
 * **PMs Bot**<br>*The appointed user to make the forementioned PM and reply*.
