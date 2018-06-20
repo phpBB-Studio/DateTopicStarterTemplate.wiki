@@ -33,7 +33,7 @@ They are either on the left-hand side or right-hand side, depending on ***admin 
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Slider
   - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on the number of participants allowed.*
   - 
-  - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*If you specifically want **unlimited** participants, set both sliders at* `0`.
+  - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*If you specifically want **unlimited** participants, set both sliders at `0`.*
 
 ![screenshot_1](https://user-images.githubusercontent.com/480857/41623407-f38bc694-7412-11e8-9664-6f6d4b9608f2.png)
 
