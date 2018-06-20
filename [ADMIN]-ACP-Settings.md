@@ -73,6 +73,8 @@ Both permissions are rather self explanatory:
 * **Can post calendar topics**<br>*The user can create events and thus be a host.*
 * **Can view the attendees**<br>*The user can view a list of people involved with an event,<br>albeit attending, applying, denied or withdrawn.*
 
+![](https://user-images.githubusercontent.com/480857/41688207-75775884-74eb-11e8-84b6-4fa696141998.png)
+
 ## Logs<a id="logs"></a>
 Various actions regarding this extension and its events are logged.<br>
 We are using all the three available logs: `Admin`, `Moderator` and `User`.<br>
