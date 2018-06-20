@@ -1,4 +1,4 @@
-1. **[Notice](#notice)** > There is a small bug in **`phpBB 3.2.2`** with **`PHP 7.2+`**.
+### 1. **[Notice](#notice)** > There is a small bug in **`phpBB 3.2.2`** with **`PHP 7.2+`**.
 
 # Date Topic Starter Template
 [ ![Date Topic Starter](https://user-images.githubusercontent.com/15745936/41604816-62883934-73e0-11e8-826a-b9c0c8b2eeb8.png) ](https://camo.githubusercontent.com/b87f04c078356430672c8c13b66f1adcb3635431/68747470733a2f2f7777772e706870626273747564696f2e636f6d2f696d616765732f647473742f647473745f76696577746f706963322e706e67)
