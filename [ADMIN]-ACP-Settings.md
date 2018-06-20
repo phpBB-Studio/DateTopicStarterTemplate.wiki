@@ -50,6 +50,8 @@ Also when creating new forums, the settings will be set to disabled by default.<
 This way you have full control over the forums where users should be able to create events.
 
 If you scroll a bit down when editing a forum, you will find the **Extended Settings** panel.<br>
+![screenshot_5](https://user-images.githubusercontent.com/480857/41688315-e4eea0e6-74eb-11e8-86ec-875d217b4a77.png)
+
 * **Enable:**<br>*If you want users to be able to create events in this forum.<br>This will also automatically list this forum as an **Event Type**.*
 * **Force:**<br>*If set to **"No"**, users can leave all fields blank (`0`) and it will not register as an event.<br>
 If set to **"Yes"**, users creating an event will be required to fill in the following fields:*
