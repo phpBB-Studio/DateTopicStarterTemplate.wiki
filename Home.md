@@ -29,7 +29,7 @@ If you are running a board that is using events, in any way what so ever, this t
 
 Once there are a few events created on your board, users can use filters to find an event they are interested in. If they have found one, they can send in an application to the host of the event. Apply, cancel, withdraw. The possibilites are unlimited.
 
-Filters, notifications, private messages, post replies. This extension has got it all and provides endless possibilities. This extensions helps you create an exceptional event everytime.
+Filters, notifications, private messages, automated post replies. This extension has got it all and provides endless possibilities. This extensions helps you create an exceptional event everytime.
 
 **Event Flowchart**
 1. ***Administrator*** enables event creation on a per-forum basis.
