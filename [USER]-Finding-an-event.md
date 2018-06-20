@@ -28,7 +28,7 @@ They are either on the left-hand side or right-hand side, depending on ***admin 
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Slider
   - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their age range.*
   - 
-  - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*If you specifically want **no age limit**, set both sliders at* `0`.
+  - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*If you specifically want **no age limit**, set both sliders at `0`.*
 - **Nr. of Participants**
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Slider
   - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on the number of participants allowed.*
