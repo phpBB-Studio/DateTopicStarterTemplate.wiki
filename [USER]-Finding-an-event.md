@@ -43,6 +43,7 @@ If you wish to apply all filters manually, and thus not have the form automatica
 2. Go to **`Board prefences`**.
 3. Go to **`Edit global settings`**.
 4. Set **`Date Topic Event Calendar extension`** to **No**.
+![screenshot_12](https://user-images.githubusercontent.com/480857/41689129-796669fe-74ef-11e8-98a0-3e1e5b70934d.png)
 
 ## Viewing participants list
 It is also possible to see who is in anyway involved with an event. If you are in the *`viewtopic`* page of the event you are interested in, you can see all the details at the top. The second to last panel shows the number of participants. Just above the number, you can click on the **`List`** 👮 link to slide down a new panel with all users involved with this event. Clicking on the same link again will hide the panel.
