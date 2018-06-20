@@ -48,6 +48,9 @@ When a **host** accepts an **applicant** into the event, the reason provided by 
 When a user ***applies***, ***cancels*** an application or ***withdraws***, a **private message** is send to the *host*.<br>
 These pm's are created and written by the Administrator in the *ACP*.<br>
 The sender of the private message is either the applicant or an assigned user/bot by the admin.
+A PM notification is provided if correctly set in UCP.
+
+![screenshot_4](https://user-images.githubusercontent.com/480857/41688762-a8b7edba-74ed-11e8-9b80-ed91ba12f3a3.png)
 
 ## Cancel event
 A host also has the possibility to **cancel** the event.<br>
