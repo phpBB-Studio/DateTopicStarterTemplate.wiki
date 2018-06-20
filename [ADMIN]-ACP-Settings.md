@@ -5,11 +5,13 @@
 4. **[Forum Settings](#forums)**
 5. **[Permissions](#permissions)**
 6. **[Logs](#logs)**
-![ACP Settings](https://phpbbstudio.com/images/dtst/dtst_acp_full.png)
+
 ## Locations<a id="locations"></a>
 ```php
 ACP > Extensions > Date Topic Starter Template > Locations
 ```
+![screenshot_8](https://user-images.githubusercontent.com/480857/41688515-b583feea-74ec-11e8-8f94-57424af7776b.png)
+
 In here you can alter the default *(preset)* locations that are available to users creating events *(hosts)*.<br>
 When creating an event, the host can choose one of the default locations from a dropdown select box.
 Locations are automatically ordered **alphabetically**.
