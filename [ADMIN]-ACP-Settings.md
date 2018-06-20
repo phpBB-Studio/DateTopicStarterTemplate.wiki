@@ -30,6 +30,8 @@ ACP > Extensions > Date Topic Starter Template > PMs settings
 ```
 
 In here you can alter and create private messages that will be send to a host, when a user/applicant performs an action.<br>
+![screenshot_6](https://user-images.githubusercontent.com/480857/41688398-513d7f24-74ec-11e8-8aa9-7ebbbb483712.png)
+
 You can use various `tokens` that will be replaced within the actual private message. All are explained individually.
 
 Then you can select a **status** for a private message, a status for the action that is performed by the user.
