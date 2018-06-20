@@ -18,6 +18,8 @@ Locations are automatically ordered **alphabetically**.
 ```php
 ACP > Extensions > Date Topic Starter Template > Settings
 ```
+![screenshot_7](https://user-images.githubusercontent.com/480857/41688470-85d65cf6-74ec-11e8-9ce4-33fa95ee3e5c.png)
+
 In here you can alter the general settings for this extension. Let's go through them.
 * **Opting if locked**<br>*If set to **"Yes"**, users will be able to withdraw from an event when the topic (and thus the event) is locked.*
 * **Filters Position**<br>*Determines on which side the filters will show up in the `viewforum`-page.<br>Filters can be applied to only show specific events, so it is easier for a user to find that one event (s)he is after.*
