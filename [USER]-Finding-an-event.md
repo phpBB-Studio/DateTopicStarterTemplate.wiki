@@ -9,25 +9,30 @@
 They are either on the left-hand side or right-hand side, depending on ***admin settings***.
 - **Event Type**
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Checkbox
-  - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their type.*<br>
+  - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their type.*
+  - 
   - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*Eventhough **event types** are names of other forums,<br>
  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp; only events created in this forum with that event type will show up.<br>
  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp; It will **NOT** import events from that forum name.*
 - **Event Location**
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Checkbox
-  - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their location.*<br>
+  - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their location.*
+  - 
   - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*Only **preset** locations are provided in this list.<br> &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp; Filtering on custom locations is **not** possible.*
 - **Event Date**
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Selector
   - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their date.*
+  - 
   - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*Entered dates are **not** included in the filter.<br> &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp; If you wish to reset a date, press the* 🔄 *sign infront of it.* 
 - **Age Range**
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Slider
   - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on their age range.*
+  - 
   - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*If you specifically want **no age limit**, set both sliders at* `0`.
 - **Nr. of Participants**
   - :pushpin: **`TYPE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; Slider
   - :information_source: **`DESCRIPTION`** &nbsp; *Filter events based on the number of participants allowed.*
+  - 
   - :warning: **`NOTICE`** &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;*If you specifically want **unlimited** participants, set both sliders at* `0`.
 
 ![screenshot_1](https://user-images.githubusercontent.com/480857/41623407-f38bc694-7412-11e8-9664-6f6d4b9608f2.png)
