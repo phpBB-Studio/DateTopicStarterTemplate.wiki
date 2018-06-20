@@ -38,6 +38,8 @@ In here you can alter and create private messages that will be send to a host, w
 
 You can use various `tokens` that will be replaced within the actual private message. All are explained individually.
 
+![screenshot_15](https://user-images.githubusercontent.com/480857/41689635-c969020c-74f1-11e8-95e7-39a548a40028.png)
+
 Then you can select a **status** for a private message, a status for the action that is performed by the user.
 1. **Application:** *Someone applies for an event.*
 2. **Cancellation:** *Someone cancels his/her application for an event.*
