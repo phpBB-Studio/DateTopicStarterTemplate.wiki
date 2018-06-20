@@ -57,3 +57,5 @@ A host also has the possibility to **cancel** the event.<br>
 This is possible by pressing the :no_entry_sign: **`Cancel event`** on the *`viewtopic`* page.<br>
 A board notification will be send to all the participants of the event.<br>
 Once an event is canceled, it is ***not*** possible to recreate an event in the same topic!<br>
+
+![screenshot_10](https://user-images.githubusercontent.com/480857/41688837-fc7495a2-74ed-11e8-92f5-6729ab042973.png)
