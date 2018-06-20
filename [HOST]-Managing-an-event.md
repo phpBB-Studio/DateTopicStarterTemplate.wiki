@@ -44,6 +44,8 @@ As you can see above, the management page consists of five sections and three co
 ## Application reasons
 When a **host** accepts an **applicant** into the event, the reason provided by the applicant will be automatically posted as a reply in the topic. The poster of this reply will either be the applicant itself or an assigned user/bot by the admin.
 
+![screenshot_11](https://user-images.githubusercontent.com/480857/41688915-5b928ff8-74ee-11e8-8c26-6136c90191db.png)
+
 ## Private Messages
 When a user ***applies***, ***cancels*** an application or ***withdraws***, a **private message** is send to the *host*.<br>
 These pm's are created and written by the Administrator in the *ACP*.<br>
