@@ -10,21 +10,6 @@ The all-in-one extension for an ***events*** board!
 @license "GNU General Public License, version 2 (GPL-2.0-only)"
 ```
 
-## Notice<a id="notice"></a>
-> ***
-> :warning: **NOTICE** :warning: <br>
-> There is a small bug in **`phpBB 3.2.2`** with **`PHP 7.2+`**.<br>
-When sending a pm to a user that has e-mail notification enabled for receiving a pm.<br>
-It will throw a **`[phpBB Debug] PHP Warning`**.
-> ```python
-> [phpBB Debug] PHP Warning: in file includes/functions_messenger.php on line 506: count(): Parameter must be an array or an object that implements Countable.
-> ```
-> This will be fixed in **`phpBB 3.2.3`** *(`3.2.3-rc1`)*<br>
-> ***Reference:***
-> - https://tracker.phpbb.com/browse/PHPBB3-15507?jql=text%20~%20%227.2%22
-> - https://github.com/phpbb/phpbb/commit/1e1097f06f8a79bc2e617d248275d0c2b8808064 
-> ***
-
 If you are running a board that is using events, in any way what so ever, this the extension for you. This extension provides all you will need for a successful events forum. Let your users become hosts and organise their very own events. All sorts of details can be filled in, such as location(s), date, host, age range and much more.
 
 Once there are a few events created on your board, users can use filters to find an event they are interested in. If they have found one, they can send in an application to the host of the event. Apply, cancel, withdraw. The possibilites are unlimited.
@@ -49,5 +34,19 @@ Filters, notifications, private messages, automated post replies. This extension
 - [**[USER] (Un)attend an event**](https://github.com/phpBB-Studio/DateTopicStarterTemplate/wiki/%5BUSER%5D-(Un)attend-an-event)
 - [**[USER] Finding an event**](https://github.com/phpBB-Studio/DateTopicStarterTemplate/wiki/%5BUSER%5D-Finding-an-event)
 
+## Notice<a id="notice"></a>
+> ***
+> :warning: **NOTICE** :warning: <br>
+> There is a small bug in **`phpBB 3.2.2`** with **`PHP 7.2+`**.<br>
+When sending a pm to a user that has e-mail notification enabled for receiving a pm.<br>
+It will throw a **`[phpBB Debug] PHP Warning`**.
+> ```python
+> [phpBB Debug] PHP Warning: in file includes/functions_messenger.php on line 506: count(): Parameter must be an array or an object that implements Countable.
+> ```
+> This will be fixed in **`phpBB 3.2.3`** *(`3.2.3-rc1`)*<br>
+> ***Reference:***
+> - https://tracker.phpbb.com/browse/PHPBB3-15507?jql=text%20~%20%227.2%22
+> - https://github.com/phpbb/phpbb/commit/1e1097f06f8a79bc2e617d248275d0c2b8808064 
+> ***
 
 
