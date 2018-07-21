@@ -5,8 +5,12 @@ Creation is only possible in the forums that have the **Date Topic Event Calenda
 When creating a 'New Topic' within one of those forums, you are prompted with additional fields on the `posting` page.
 
 ```js
-		if you NOT want to create an event, but a regular topic: 
+		If you do NOT want to create an event, but a regular topic: 
 		  Leave all "Date Topic Event Calendar" fields empty!
+		
+		Note: 
+		this can be done ONLY in those enabled forums which got
+		the option for NOT mandatory fields.
 ```
 ![screenshot_9](https://user-images.githubusercontent.com/480857/41688707-79741a92-74ed-11e8-932d-03e6d0d82417.png)
 
